@@ -1,0 +1,21 @@
+{
+  "module": {
+    "name": "imageLoader",
+    "type": "har",
+    "deviceTypes": [
+      "default"
+    ],
+    // 增加ts导出配置
+    "metadata": [
+      {
+        "name": "UseTsHar",
+        "value": "true"
+      }
+    ],
+    "requestPermissions": [
+      {
+        "name": "ohos.permission.INTERNET"
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+-keep
+./src/main/ets/ImageLoader.ets
+./src/main/ets/request/Request.ets
+./src/main/ets/request/RequestWrapper.ets
+./src/main/ets/request/RequestState.ets
+./src/main/ets/key/IImageLoadKey.ets
+./src/main/ets/key/DefaultImageKey.ets
+./src/main/ets/vendor/spark-md5.js
+./src/main/ets/util/BitmapUtil.ets
+./src/main/ets/dto/**
+./src/main/ets/constants/**

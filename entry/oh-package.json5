@@ -1,0 +1,11 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "Demo application for the image_loader HarmonyOS library.",
+  "main": "",
+  "author": "qinbaobao",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@qinbaobao/image_loader": "file:../imageLoader"
+  }
+}

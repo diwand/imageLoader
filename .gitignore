@@ -1,0 +1,25 @@
+/node_modules
+/oh_modules
+/local.properties
+/.idea
+**/build
+/.hvigor
+.cxx
+/.clangd
+/.clang-format
+/.clang-tidy
+**/.test
+/.appanalyzer
+oh-package-lock.json5
+
+# Local signing materials
+*.cer
+*.crt
+*.csr
+*.jks
+*.key
+*.keystore
+*.p12
+*.p7b
+*.pem
+*.pfx
